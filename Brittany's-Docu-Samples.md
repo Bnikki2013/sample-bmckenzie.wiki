@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Title-of-my-document)
+2. [My life](#My-life-1988)
+
 # Title of my document
 ## Sub-title
 Here is my documentation.
